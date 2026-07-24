@@ -1,8 +1,17 @@
 Hi there 👋
 
-I'm Subhagato Adak, a passionate Data Scientist and Product Manager with extensive experience in leveraging statistical modeling, Marekting Mix Modeling,  advanced NLP techniques, and generative AI (GenAI) to develop innovative products. My work focuses on bridging the gap between complex technical concepts and actionable business insights, driving strategic decisions that enhance productivity and operational efficiency. With a strong background in leading cross-functional teams and managing end-to-end AI product lifecycles, I am dedicated to pushing the boundaries of AI applications and technology adoption across diverse industries.
+I am Subhagato Adak, a Generative AI, AI Product, and Data Science leader with nearly a decade of experience building analytics and AI solutions across consulting, consumer goods, market research, financial services, and enterprise technology.
 
-I specialize in creating scalable, ethical, and high-impact AI solutions that solve real-world problems. Whether it involves building smart assistants, designing interactive analytical tools, or developing frameworks for efficient NLP and machine learning processes, I am committed to continuous learning and improvement.
+My work sits at the intersection of enterprise AI architecture, product strategy, responsible AI, statistical modelling, Market Mix Modelling, natural language processing, and agentic systems. I focus on taking complex AI ideas from concept to production and turning them into governed, scalable, and measurable business capabilities.
+
+I currently work on enterprise GenAI platforms, AI agents, decision intelligence, and the governance layers required to deploy them safely. My areas of interest include intent-constrained orchestration, deterministic tool execution, LLM evaluation, observability, guardrails, epistemic transparency, and the design of AI systems that remain auditable, reproducible, and accountable in production.
+
+I have led cross-functional teams, built AI capabilities from the ground up, owned products across their full lifecycle, and collaborated closely with engineering, legal, privacy, security, analytics, and business stakeholders. My experience includes smart assistants, agentic Market Mix Modelling, recommendation systems, document intelligence, video analytics, knowledge retrieval, testing frameworks, and enterprise AI control architectures.
+
+Through my GitHub projects, I explore practical approaches to governed AI agents, context-aware retrieval, knowledge graphs, evaluation systems, multi-agent reasoning, prompt frameworks, automated testing, and feedback-driven AI improvement.
+
+I believe the most valuable AI systems are not simply powerful. They are useful, explainable, controlled, and designed around real organisational needs.
+
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/63c5ab54-d7f4-403b-b4b9-884ca4f480fb" width="640" alt="Agentic AI Animation" />
