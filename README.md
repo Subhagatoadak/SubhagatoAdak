@@ -13,9 +13,8 @@ Through my GitHub projects, I explore practical approaches to governed AI agents
 I believe the most valuable AI systems are not simply powerful. They are useful, explainable, controlled, and designed around real organisational needs.
 
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/63c5ab54-d7f4-403b-b4b9-884ca4f480fb" width="640" alt="Agentic AI Animation" />
-</div>
+<img width="720" height="358" alt="Cyberpunk AI Research Banner Animation (2x)" src="https://github.com/user-attachments/assets/924c0f52-32e9-4476-87b5-c2b342718aad" />
+
 
 ---
 
